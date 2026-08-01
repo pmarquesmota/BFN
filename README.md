@@ -31,7 +31,9 @@ H5 ... I21 ... D21 ...\r\n
 ## Extended BFN
 This notation can be generalized to any type. However, since the type length is variable, its size MUST be specified beforehand. An eBFN looks like this:
 
+```
 1 # S21.G00.50.002
 29 Rémunération nette fiscale I5 1_456 
+```
 
 (taken from the French [DSN](https://www.net-entreprises.fr/media/documentation/dsn-cahier-technique-2026.1.pdf), page 243)
