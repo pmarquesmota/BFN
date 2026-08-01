@@ -20,6 +20,6 @@ An implementation MAY restrict the size of the BFN to 64 bytes, or 512bits, whic
 * I is 2 digits wide, up to 21 alphanumerical letters
 * D is 2 digits wide, up to 21 alphanumerical letters
 
-H5 ... I21 ... D21 ...\r\n\r\n
-3   5 1 4  21 1 4  21  4
-9       26      29
+H5 ... I21 ... D21 ...\r\n\r\n  
+3   5 1 4  21 1 4  21  4  
+9       26      29  
